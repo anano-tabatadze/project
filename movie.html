@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Watchlist</title>
+    <link rel="stylesheet" href="moviestyle.css">
+</head>
+<body>
+     <header>
+        <h1>🎬 Movie Watchlist</h1>
+        <p>Manage your favorite movies</p>
+    </header>
+
+    <section class="statistics">
+        <div class="card">
+            <h2>Total Movies</h2>
+            <p id="totalMovies">0</p>
+        </div>
+        <div class="card">
+            <h2>Watched</h2>
+            <p id="watchedMovies">0</p>
+        </div>
+        <div class="card">
+            <h2>Not Watched</h2>
+            <p id="unwatchedMovies">0</p>
+        </div>
+        <div class="card">
+            <h2>Average Rating</h2>
+            <p id="averageRating">0</p>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Add New Movie</h2>
+        <form id="movieForm">
+            <label>Movie Title</label>
+            <input type="text" id="title" placeholder="Enter movie title" required>
+
+            <label>Genre</label>
+            <select id="genre">
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Drama">Drama</option>
+                <option value="Fantasy">Fantasy</option>
+                <option value="Horror">Horror</option>
+                <option value="Romance">Romance</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Thriller">Thriller</option>
+            </select>
+
+            <label>Release Year</label>
+            <input type="number" id="year" placeholder="2026" min="1900" max="2100" required>
+
+            <label>Rating (1-10)</label>
+            <input type="number" id="rating" min="1" max="10" required>
+
+            <label>
+                <input type="checkbox" id="watched"> Watched
+            </label>
+            <button type="submit">Add Movie</button>
+        </form>
+    </section>
+
+    <section class="controls">
+        <input type="text" id="searchInput" placeholder="Search movie...">
+        <select id="genreFilter">
+            <option value="All">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Horror">Horror</option>
+            <option value="Romance">Romance</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Thriller">Thriller</option>
+        </select>
+
+        <select id="statusFilter">
+            <option value="All">All Status</option>
+            <option value="Watched">Watched</option>
+            <option value="Not Watched">Not Watched</option>
+        </select>
+
+        <select id="sortMovies">
+            <option value="title">Sort by Title</option>
+            <option value="rating">Sort by Rating</option>
+            <option value="year">Sort by Year</option>
+        </select>
+    </section>
+
+    <section>
+        <h2>Movie Collection</h2>
+        <div id="movieList" class="movie-list"></div>
+    </section>
+
+    <footer>
+        <p>Web Programming II Final Project</p>
+        <p>Mariam Khelaia & Anano Tabatadze</p>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
